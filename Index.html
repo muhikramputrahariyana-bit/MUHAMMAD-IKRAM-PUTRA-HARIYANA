@@ -1,13 +1,165 @@
-<html>
-  <head
-    <title>
-    WELCOME
-  </title>
-  </head>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Saya</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#6dd5ed,#2193b0);
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.2);
+}
+
+nav h2{
+    color:#fff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Section */
+section{
+    padding:60px 40px;
+}
+
+/* Card */
+.card{
+    background:white;
+    color:#333;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Home */
+.home{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.home h1{
+    font-size:40px;
+}
+
+.home p{
+    margin-top:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
 <body>
-  <center>
-    <h1>SELAMAT DATANG</h1>
-    <p>design and created by SMAN14 Makassar</p>
-  </center>
- </body>
-</html>
+
+<nav>
+<h2>MyPorto</h2>
+<ul>
+<li><a href="#tentang">Tentang Saya</a></li>
+<li><a href="#pendidikan">Pendidikan</a></li>
+<li><a href="#keahlian">Keahlian</a></li>
+<li><a href="#pengalaman">Pengalaman</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<section class="home">
+<h1>Halo, Saya Ikram 👋</h1>
+<p>Pelajar SMA yang tertarik dengan teknologi, desain, dan pengembangan web.</p>
+</section>
+
+<section id="tentang">
+<h2>Tentang Saya</h2>
+<div class="card">
+<p>Saya adalah seorang siswa SMA yang memiliki minat dalam dunia teknologi dan desain web. Saya suka belajar hal baru, terutama tentang coding, desain, dan kreativitas digital.</p>
+</div>
+</section>
+
+<section id="pendidikan">
+<h2>Pendidikan</h2>
+<div class="card">
+<ul>
+<li>SMA — 2023 - Sekarang</li>
+<li>SMP — 2020 - 2023</li>
+<li>SD — 2014 - 2020</li>
+</ul>
+</div>
+</section>
+
+<section id="keahlian">
+<h2>Keahlian</h2>
+<div class="card">
+<ul>
+<li>HTML Dasar</li>
+<li>CSS Dasar</li>
+<li>Desain Canva</li>
+<li>Editing Video</li>
+<li>Public Speaking</li>
+</ul>
+</div>
+</section>
+
+<section id="pengalaman">
+<h2>Pengalaman</h2>
+<div class="card">
+<ul>
+<li>Panitia kegiatan sekolah</li>
+<li>Membuat desain poster sekolah</li>
+<li>Belajar membuat website sederhana</li>
+</ul>
+</div>
+</section>
+
+<section id="kontak">
+<h2>Kontak</h2>
+<div class="card">
+<p>Email: ikram@email.com</p>
+<p>Instagram: @ikram</p>
+<p>WhatsApp: 08xxxxxxxxxx</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Portofolio Ikram</p>
+</footer>
+
+</body>
+  </html>
